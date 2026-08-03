@@ -1,0 +1,310 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Friendship Day 💛</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&family=Caveat:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow"></div>
+
+    <!-- Background -->
+    <div class="gradient"></div>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <!-- Floating Hearts -->
+   
+
+    <!-- Petals -->
+    <div class="petals">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ===========================
+         LANDING PAGE
+    ============================ -->
+
+    <section id="landing" class="page active">
+
+        <div class="hero-left">
+
+            <p class="small">
+                Hey, Sunshine ☀️
+            </p>
+
+            <h1>
+                Some people don't just become friends...
+            </h1>
+
+            <p class="intro">
+                They become your favourite memories.
+                <br><br>
+                This little memory book isn't just about moments.
+                It's about someone who unknowingly made ordinary days feel special.
+                <br><br>
+                This one is for you,
+                <strong>Bhondu.</strong> 🌸
+            </p>
+
+            <button id="openBtn">
+                Open Our Little Memory Book 💛
+            </button>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="envelope">
+
+                <div class="letter">
+                    <p>
+                        For<br>
+                        <strong>Unnu 🌸</strong>
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+         MEMORY PAGE
+    ============================ -->
+
+    <section id="memory" class="page">
+
+        <div class="left">
+
+            <div id="chapter">
+                Chapter
+            </div>
+
+            <h1 id="title">
+                Title
+            </h1>
+
+            <p id="message">
+                Message goes here.
+            </p>
+
+            <!-- Progress -->
+            <div class="progressBar">
+                <div id="progressFill"></div>
+            </div>
+
+            <div class="counter" id="count">
+                1 / 14
+            </div>
+
+            <div class="controls">
+
+                <button id="playMusic">
+                    🎵 Play Memory
+                </button>
+
+                <button id="nextBtn">
+                    Next →
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="right">
+
+            <div class="polaroid">
+
+                <div class="tape"></div>
+
+                <img id="memoryImage"
+                     src="images/1.jpg"
+                     alt="Memory">
+
+                <div class="caption">
+                    our little chaos ♡
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        <!-- ===========================
+         ENDING PAGE
+    ============================ -->
+
+    <section id="ending" class="page">
+
+        <div class="letterCard">
+
+            <h1>
+                Thank You For Everything ✨
+            </h1>
+
+            <p>
+
+                Even if our paths have drifted apart,
+                nothing changes the fact that you were there for me when I needed someone the most.
+
+                <br><br>
+
+                When everything felt heavy,
+                you somehow managed to bring back my smile.
+
+                <br><br>
+
+                I'll forever be grateful for your warmth,
+                your patience,
+                and simply for being you.
+
+                <br><br>
+
+                No matter where life takes us,
+                I'll always remember this chapter with a full heart.
+
+                <br><br>
+
+                I still miss my favourite bhondu buddy.
+
+                <br><br>
+
+                And I genuinely hope that someday,
+                we find our way back to the friendship we once had.
+
+                <br><br>
+
+                Until then...
+
+                <br><br>
+
+                Keep radiating sunshine,
+                Unnu. ☀️🌸
+
+            </p>
+
+            <button id="openLast">
+                One Last Memory 💛
+            </button>
+
+            <h2>
+                ~ Fellow Bhondu
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+         FINAL PAGE
+    ============================ -->
+
+    <section id="lastPage" class="page">
+
+        <div class="finalScene">
+
+            <div class="finalPhoto">
+
+                <img
+                    src="images/final.jpg"
+                    alt="Final Memory">
+
+            </div>
+
+            <div class="finalText">
+
+                <h1>
+                    Happy Friendship Day, Unnu 💛
+                </h1>
+
+                <p>
+
+                    Somewhere between all the random conversations and stupid jokes, 
+                    
+                    you became someone I’m truly grateful to have in my life. 
+
+                    <br><br>
+
+                    Thank you for everything. 😊
+
+                    <br><br>
+
+                    
+            
+
+                    You'll forever be my
+                    <strong>"Saudebaazi"</strong>. 💛
+
+                </p>
+
+                <div class="secretMessage">
+
+                    P.S.
+
+                    If life ever becomes too noisy...
+
+                    I hope you remember there'll always be one fellow bhondu
+                    cheering for you. 🌸
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Floating hearts -->
+
+    <div id="heartContainer"></div>
+
+    <!-- Sparkles -->
+
+    <div id="sparkles"></div>
+
+    <!-- Audio -->
+
+    <audio
+        id="bgMusic"
+        preload="auto">
+    </audio>
+
+    <audio
+        id="finalMusic"
+        src="music/final.mp3"
+        preload="auto">
+    </audio>
+
+    <!-- Confetti -->
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
